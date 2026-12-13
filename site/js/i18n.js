@@ -270,7 +270,7 @@
     "es": "Cada paso sumó una capa: middleware, contenedores, cloud, GitOps, SRE e IA."
   },
   "jun 2025 – atual": {
-    "en": "Jun 2025 – present",
+    "en": "Jun 2025 – Nov 2026",
     "es": "jun 2025 – actual"
   },
   "Atual": {
