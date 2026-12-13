@@ -131,9 +131,9 @@
     "en": "Defining and tracking SLIs, SLOs and SLAs for availability, latency, error rate and service quality.",
     "es": "Definición y seguimiento de SLIs, SLOs y SLAs para disponibilidad, latencia, tasa de errores y calidad de los servicios."
   },
-  "Cactus Gaming · 2025–atual": {
-    "en": "Cactus Gaming · 2025–present",
-    "es": "Cactus Gaming · 2025–actual"
+  "Cactus Tecnologia LTDA · 2025–atual": {
+    "en": "Tecnologia LTDA · 2025–present",
+    "es": "Tecnologia LTDA · 2025–actual"
   },
   "Deploy declarativo de microsserviços": {
     "en": "Declarative microservice deployments",

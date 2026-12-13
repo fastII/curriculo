@@ -138,7 +138,7 @@
       tech: ["Azure AKS", "OpenShift", "Terraform", "ArgoCD", "Azure Pipelines", "GitHub Actions", "ACR", "Velero", "Skopeo", "KEDA", "Azure Policy", "Kubewarden", "Azure SQL", "Cosmos DB", "Azure Files"],
     },
     {
-      tab: "GKE → Amazon EKS", org: { pt: "Cactus Gaming · 2025–atual", en: "Cactus Gaming · 2025–present", es: "Cactus Gaming · 2025–actual" }, tipo: "Cloud → Cloud",
+      tab: "GKE → Amazon EKS", org: { pt: "Cactus Tecnologia LTDA · 2025–2026", en: "Cactus Tecnologia LTDa · 2025–2026", es: "Cactus Tecnologia LTDA · 2025–2026" }, tipo: "Cloud → Cloud",
       desafio: {
         pt: "Mover a plataforma Kubernetes do Google Cloud para a AWS mantendo os SLOs dos serviços e a experiência dos times de desenvolvimento.",
         en: "Move the Kubernetes platform from Google Cloud to AWS while keeping service SLOs and the developer experience intact.",
